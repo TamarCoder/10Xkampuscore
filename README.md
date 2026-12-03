@@ -1,2 +1,1 @@
-# 10Xkampuscore.
-10Xkampuscore.
+Hello world

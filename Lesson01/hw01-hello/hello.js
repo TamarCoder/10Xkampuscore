@@ -1,4 +1,4 @@
- // hello.js - my first program
+// hello.js - my first program
 
 console.log('Hello!');
 console.log('My name is Tamar');

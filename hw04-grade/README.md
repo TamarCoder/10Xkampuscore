@@ -11,6 +11,10 @@ node grade.js
 ## Terminal output
 
 ```
+Your score is: 0, You received: F, Result: not passed, Try again.
+Your score is: 50, You received: F, Result: not passed, Try again.
+Your score is: 51, You received: E, Result: passed, You passed, but just barely.
+Your score is: 91, You received: A, Result: passed, Excellent!
 Your score is: 100, You received: A, Result: passed, Excellent!
 ```
 
